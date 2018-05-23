@@ -1,3 +1,3 @@
 Installation and Configuration
 ======
-![Installation and Configuration](https://user-images.githubusercontent.com/2355314/40411010-d471a166-5e8c-11e8-9082-8df8c558b4be.jpg)
+![steps-to-install-dnif](https://user-images.githubusercontent.com/2355314/40420351-d2bf104c-5ea5-11e8-81d8-9a63cdc0203f.jpg)
