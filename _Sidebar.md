@@ -13,8 +13,8 @@
 4.[Interacting With DNIF](https://github.com/dnif/AWS-Digi/wiki/Interacting-with-DNIF)
 + [Static With Eventearch](https://github.com/dnif/AWS-Digi/wiki/Static-with-EventSearch)
 + [Dynamic Data Handle using Postman](https://github.com/dnif/AWS-Digi/wiki/Dynamic-dataset-handle-with-Postman)
-+ [Dynamic using HTTP API] (https://github.com/dnif/AWS-Digi/wiki/Dynamic-dataset-handle-with-HTTP-API)
-5.[]
++ [Dynamic using HTTP API](https://github.com/dnif/AWS-Digi/wiki/Dynamic-dataset-handle-with-HTTP-API)
+
 
 ***
 
