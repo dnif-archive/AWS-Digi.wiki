@@ -5,11 +5,11 @@
 
 ***
 
-2.[DNIF Installation](https://github.com/dnif/AWS-Digi/wiki/Installation-of-DNIF)
+2.[DNIF]
 
 ***
 
-3.[DNIF]
+3.[DNIF](https://github.com/dnif/AWS-Digi/wiki/Installation-of-DNIF)
 
 ***
 
