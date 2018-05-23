@@ -6,7 +6,8 @@
 
 ***
 
-3.[DNIF Installation](https://github.com/dnif/AWS-Digi/wiki/Installation-of-DNIF)
+3.[DNIF Installation]()
++ [Process Infograph](https://github.com/dnif/AWS-Digi/wiki/Installation-of-DNIF)
 
 ***
 
