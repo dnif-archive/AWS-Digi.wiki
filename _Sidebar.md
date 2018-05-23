@@ -1,4 +1,14 @@
 1.[Home](https://github.com/dnif/AWS-Digi/wiki)
-+ [<FirstPageName>](https://github.com/<Username>/<Project Name>/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/<Username>/<Project Name>/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/<Username>/<Project Name>/wiki/<ThirdPageName>)
++ [example]()
++ [example]()
++ [Example]()
+2.[DNIF Installation](https://github.com/dnif/AWS-Digi/wiki/Installation-of-DNIF)
+3.[DNIF]
+4.[Interacting With DNIF]
++ [Static]
++ [Dynamic using Postman]
++ [Dynamic using HTTP API]
+5.[]
+6.[Extra]
++ [References]
++ [List of Dynamic datasets]
