@@ -23,3 +23,4 @@
 
 + [References](https://github.com/dnif/AWS-Digi/wiki/References)
 + [List of Dynamic datasets related to security](https://github.com/dnif/AWS-Digi/wiki/List-of-dynamic-dataset)
++ [How to make static ip in ubuntu](https://github.com/dnif/AWS-Digi/wiki/How-to-make-Static-Ip)
