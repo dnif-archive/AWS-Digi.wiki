@@ -1,11 +1,8 @@
 1.[Home](https://github.com/dnif/AWS-Digi/wiki)
-+ [example]()
-+ [example]()
-+ [Example]()
 
 ***
 
-2.[DNIF]
+2.[DNIF](https://github.com/dnif/AWS-Digi/wiki/DNIF)
 
 ***
 
