@@ -80,7 +80,7 @@ Docker Installation official Link:[Click here](https://docs.docker.com/install/l
    1. `DKEY` : Put your own deployment key. Check email title: **DNIF: Getting Started**
    1. `CRIP` : Replace this value with the IP address of the machine on which the installation is being done.
 In case you don't know IP address open terminal and type ifconfig and run command. 
-> Try to keep localhost IP static. If it's dynamic. Check [this]()
+> Try to keep localhost IP static. If it's dynamic. Check [this](https://github.com/dnif/AWS-Digi/wiki/How-to-make-Static-Ip#static-ip)
 5. run `sudo docker-compose up` inside a10 directory. This command successfully performs a “pull” operation , which gets the latest code from the online repository and runs the same.
 
 > Do not close the “Terminal” window after the above command has been executed, otherwise the application will cease  
