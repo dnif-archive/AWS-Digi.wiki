@@ -1,8 +1,13 @@
 # DNIF
+## How does DNIF work:- 
+
+![](https://user-images.githubusercontent.com/2355314/40480245-74fa6774-5f6b-11e8-8482-2c1a0719f373.jpg)
+
 ## Dashboard Creation in DNIF
+
 DNIF provides users a very useful feature of creating Dashboards in it, through which the users can view the dataset in form of graphs and can analyze that.
 
-It offers various graphical formats like: - Bar-Graphs, Line-Graphs, and Pie-Charts etc. through which data could be visualized.
+It offers various graphical formats like Bar-Graphs, Line-Graphs, and Pie-Charts etc. through which data could be visualized.
 
 For creating the dashboard you just need to upload the dataset in ‘json’ format for dynamic datasets and in ‘csv’ for static datasets. After uploading the data you can view and operate it through DQL (DNIF Query Language). 
 Now there is an option to create the dashboard, in which you can select the types of widgets you need to display at your dashboard.
