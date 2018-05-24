@@ -10,7 +10,8 @@ DNIF provides users a very useful feature of creating Dashboards in it, through 
 It offers various graphical formats like Bar-Graphs, Line-Graphs, and Pie-Charts etc. through which data could be visualized.
 
 For creating the dashboard you just need to upload the dataset in ‘json’ format for dynamic datasets and in ‘csv’ for static datasets. After uploading the data you can view and operate it through DQL (DNIF Query Language). 
-Now there is an option to create the dashboard, in which you can select the types of widgets you need to display at your dashboard.
+Now there is an option to create the dashboard, in which you can select the types of widgets you need to display on your dashboard.
 
 You can customize the widgets and the charts according to your view, by default DNIF gives you Pie-Chart.
-By all these features it becomes easier to proper visualize the data and to operate and visualize it. DNIF makes it easier for the users who want to operate on the dynamic data as well as static one and to gather some meaning from it.
+By all these features it becomes easier to properly visualize the data and to operate and visualize it. DNIF makes it easier for the users who want to operate on the dynamic data as well as static one and to gather some meaning from it.
+
