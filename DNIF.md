@@ -1,4 +1,4 @@
-# DNIF
+# About DNIF
 ## How does DNIF work:- 
 
 ![](https://user-images.githubusercontent.com/2355314/40480245-74fa6774-5f6b-11e8-8482-2c1a0719f373.jpg)
