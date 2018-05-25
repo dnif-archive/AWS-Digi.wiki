@@ -15,3 +15,4 @@ Now there is an option to create the dashboard, in which you can select the type
 You can customize the widgets and the charts according to your view, by default DNIF gives you Pie-Chart.
 By all these features it becomes easier to properly visualize the data and to operate and visualize it. DNIF makes it easier for the users who want to operate on the dynamic data as well as static one and to gather some meaning from it.
 
+## Working with Reports
