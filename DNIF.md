@@ -16,3 +16,6 @@ You can customize the widgets and the charts according to your view, by default 
 By all these features it becomes easier to properly visualize the data and to operate and visualize it. DNIF makes it easier for the users who want to operate on the dynamic data as well as static one and to gather some meaning from it.
 
 ## Working with Reports
+Reports are an elegant way to represent any type of data. If you have done a particular operation on the data and want to store and show it separately, then reports are your way out. You can create a report describing the topic and haveing all he contents you want to show. Also, there is various information in the repository that is quite difficult to understand, thus we can create a report which will consist of all the relevant information in that. 
+In reports, you can also add various sections like Description, Data Table etc.
+To know more about Reports and Creating a report in DNIF, visit [here](https://dnif.it/docs/guides/tutorials/how-to-create-reports.html)
