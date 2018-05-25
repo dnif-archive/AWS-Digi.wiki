@@ -16,10 +16,10 @@ You can customize the widgets and the charts according to your view, by default 
 By all these features it becomes easier to properly visualize the data and to operate and visualize it. DNIF makes it easier for the users who want to operate on the dynamic data as well as static one and to gather some meaning from it.
 
 ## Working with Reports
-Reports are an elegant way to represent any type of data. If you have done a particular operation on the data and want to store and show it separately, then reports are your way out. You can create a report describing the topic and having all the contents you want to show. Also, there is various information in the repository that is quite difficult to understand, thus we can create a report which will consist of all the relevant information in that. 
+Reports are an elegant way to represent any type of data. If you have done a particular operation on the data and want to store and show it separately, then reports are your way out. You can create a report describing the topic and having all the contents you want to show. Also, there is various information in the repository that is quite difficult to understand, thus you can create a report which will consist of all the relevant information in that. 
 In reports, you can also add various sections like Description, Data Table etc.
 
-To know more about Reports and Creating a report in DNIF, visit [here](https://dnif.it/docs/guides/tutorials/how-to-create-reports.html)
+To know more about Reports and creating a Report in DNIF, visit [here](https://dnif.it/docs/guides/tutorials/how-to-create-reports.html)
 
 ## Working with Modules
 Modules help us look up within multiple entities in a dataset. They are triggered as per the logic set in its query, and when executed, helps us visualize the data. Thus relevant module getting triggered gives us the relevant intel about the data.
@@ -27,3 +27,6 @@ Modules help us look up within multiple entities in a dataset. They are triggere
 To know more about Modules and how to create a Module visit [here](https://dnif.it/docs/guides/tutorials/how-to-create-modules.html)
 
 ## Working with Templates
+Templates help to add pre-built content in your repository. Thus it helps to type less and use data in a less time.
+You can also create reports that use pre-defined templates. You are basically automating a task by creating a template.
+To know more about Template and how to create a Template visit [here](https://dnif.it/docs/guides/tutorials/how-to-create-templates.html)
