@@ -29,4 +29,5 @@ To know more about Modules and how to create a Module visit [here](https://dnif.
 ## Working with Templates
 Templates help to add pre-built content in your repository. Thus it helps to type less and use data in a less time.
 You can also create reports that use pre-defined templates. You are basically automating a task by creating a template.
+
 To know more about Template and how to create a Template visit [here](https://dnif.it/docs/guides/tutorials/how-to-create-templates.html)
