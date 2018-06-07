@@ -49,3 +49,9 @@ Using Static data with DNIF Eventstore [here](https://github.com/dnif/AWS-Digi/w
 After using the static data the main aim is to use the dynamic real-time data. Thus, handling Dynamic data through Postman, [here](https://github.com/dnif/AWS-Digi/wiki/Dynamic-dataset-handle-with-Postman) 
 
 Using Dynamic dataset through HTTP-API, [here](https://github.com/dnif/AWS-Digi/wiki/Dynamic-dataset-handle-with-HTTP-API)
+
+### **Diagrammatic Representation of the process followed:- **
+
+Thanks to [SOC-18/Genesis](https://github.com/dnif/SOC18-genesis/issues/5)
+
+![dnif](https://user-images.githubusercontent.com/37046361/41085994-45af4494-6a56-11e8-96e4-56a19cf8e348.png)
