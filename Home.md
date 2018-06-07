@@ -4,3 +4,9 @@
 
 AWS-Digi is a ‘DNIF Open Source’ project which works on processing large volumes of real-time data inside DNIF, operating it, analyzing it, and generating alerts. This real-time data is the one which is delivered immediately after collection, e.g. Logs etc. DNIF also serves as an Analytical tool to query the data, to look for a particular event in the chain of events and to model the data by visualizing it.
 
+### **Objective**
+
+* Understanding DNIF Open Big Data Analytics Platform.
+* Analysis of Real-Time dataset through DQL (DNIF Query Language).
+* Generating alerts on DNIF console.
+* Visualizing the data through creating Dashboards and charts.
