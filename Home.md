@@ -32,6 +32,14 @@ Following are the tools used while running the project through DNIF :
 
 Most of the resources listed below provide lists and/or APIs to obtain up-to-date (hopefully) information with regards to threats/attacks. All kinds of tools for parsing, creating and editing can be used for Threat Intelligence. But in this project, we used simple Python code to parse the data out of the data source. We used Python-based libraries like Beautiful Soup ver 4.0 in our code through which we were able to store the data in the required format i.e., the XLSX/JSON/CSV formats and further post the data to the platform used (DNIF).
 
-### **Installaing and Configuring DNIF**
+### **Installing and Configuring DNIF**
 
 To know more about Installation and Configuration of DNIF visit [here](https://github.com/dnif/AWS-Digi/wiki/DNIF-Installation-Step-By-Step)
+
+### **Working of DNIF**
+
+To know about Dashboard, Module, Template creation in DNIF visit [here](https://github.com/dnif/AWS-Digi/wiki/Working-with-DNIF)
+
+### **Interacting with DNIF**
+
+After installing and 
