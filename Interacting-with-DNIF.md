@@ -11,4 +11,4 @@ You can interact with DNIF with Web Console, all you need to do is install DNIF 
 1. **Save Query:** It’s easy to save your work for later or repeated use. Save your queries under a name that you can reuse using %name_of_saved_search on the query field.
 1. **Download Results:** Download Results allows you to download the current data stack in a json, csv or Excel format.
 1. **Calendar:** This is an easy to use date picker. It allows you to pick from a list of preset date ranges or gives you the provision to set a custom date time range before the query.
-1.** Result Set or Data Stack:** Apart from being the outcome of the query, the Result Set also allows you to click on data points and refine your query. It has a header that allows the user to visually show or hide data. 
+1. **Result Set or Data Stack:** Apart from being the outcome of the query, the Result Set also allows you to click on data points and refine your query. It has a header that allows the user to visually show or hide data. 
