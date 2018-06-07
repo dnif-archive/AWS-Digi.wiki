@@ -7,7 +7,7 @@
 
 ***
 
-3.[Working with DNIF](https://github.com/dnif/AWS-Digi/wiki/DNIF)
+3.[Working with DNIF](https://github.com/dnif/AWS-Digi/wiki/Working-with-DNIF)
 ***
 
 4.[Interacting With DNIF](https://github.com/dnif/AWS-Digi/wiki/Interacting-with-DNIF)
