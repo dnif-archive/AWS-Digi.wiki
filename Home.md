@@ -10,3 +10,13 @@ AWS-Digi is a ‘DNIF Open Source’ project which works on processing large vol
 * Analysis of Real-Time dataset through DQL (DNIF Query Language).
 * Generating alerts on DNIF console.
 * Visualizing the data through creating Dashboards and charts.
+
+### **Platform**
+
+DNIF is a data platform that can collect, parse, enrich, index, balance, and analyze data in a continuously changing environment, helping enterprises take precautionary measures for cyber defense. It allows users to partition one data infrastructure and enable multiple teams to solve many challenges. Visit https://dnif.it to know more.
+
+DNIF could be run using: 
+• Virtual Box 
+• JetBrains: PyCharm Community Edition
+• Ubuntu 16.04 or above 
+• Docker
