@@ -50,7 +50,7 @@ After using the static data the main aim is to use the dynamic real-time data. T
 
 Using Dynamic dataset through HTTP-API, [here](https://github.com/dnif/AWS-Digi/wiki/Dynamic-dataset-handle-with-HTTP-API)
 
-### **Diagrammatic Representation of the process followed:- **
+### **Diagrammatic Representation of the process followed:-**
 
 Thanks to [SOC-18/Genesis](https://github.com/dnif/SOC18-genesis/issues/5)
 
