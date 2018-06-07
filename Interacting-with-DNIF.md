@@ -8,6 +8,9 @@ You can interact with DNIF with Web Console, all you need to do is install DNIF 
 
 1. **Search Box:** Fire your query and get desired output here.Data Query Language (SDQL) is also easy. The search box automatically suggests syntax help and prompts you to known field names.
 1. **Side Bar:** The Sidebar lets you refine your search results with a filter on the field list, it also allows you to change your field view parameters.
+
+
+Now to begin with DQL we suggest you to click [here](https://dnif.it/docs/learn/DQL/) , which will give you idea how SDQL (Simple Data Query Language) is easy to use and perform which gives better result.
 1. **Save Query:** It’s easy to save your work for later or repeated use. Save your queries under a name that you can reuse using %name_of_saved_search on the query field.
 1. **Download Results:** Download Results allows you to download the current data stack in a json, csv or Excel format.
 1. **Calendar:** This is an easy to use date picker. It allows you to pick from a list of preset date ranges or gives you the provision to set a custom date time range before the query.
