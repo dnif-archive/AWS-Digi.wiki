@@ -42,4 +42,10 @@ To know about Dashboard, Module, Template creation in DNIF visit [here](https://
 
 ### **Interacting with DNIF**
 
-After installing and 
+After installing and working, how to interact with DNIF, visit [here](https://github.com/dnif/AWS-Digi/wiki/Interacting-with-DNIF)
+
+Using Static data with DNIF Eventstore [here](https://github.com/dnif/AWS-Digi/wiki/Static-with-EventSearch)
+
+After using the static data the main aim is to use the dynamic real-time data. Thus, handling Dynamic data through Postman, [here](https://github.com/dnif/AWS-Digi/wiki/Dynamic-dataset-handle-with-Postman) 
+
+Using Dynamic dataset through HTTP-API, [here](https://github.com/dnif/AWS-Digi/wiki/Dynamic-dataset-handle-with-HTTP-API)
