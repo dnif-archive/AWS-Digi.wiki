@@ -23,3 +23,7 @@ Following are the tools used while running the project through DNIF :
 * Ubuntu 16.04 or above 
 * Docker
 * Postman
+
+### **Sources and Usage**
+
+Most of the resources listed below provide lists and/or APIs to obtain up-to-date (hopefully) information with regards to threats/attacks. All kinds of tools for parsing, creating and editing can be used for Threat Intelligence. But in this project, we used simple Python code to parse the data out of the data source. We used Python-based libraries like Beautiful Soup ver 4.0 in our code through which we were able to store the data in the required format i.e., the XLSX/JSON/CSV formats and further post the data to the platform used (DNIF).
