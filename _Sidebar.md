@@ -2,13 +2,12 @@
 
 ***
 
-2.[DNIF](https://github.com/dnif/AWS-Digi/wiki/DNIF)
+2.[DNIF Installation](https://github.com/dnif/AWS-Digi/wiki/DNIF-Installation-Step-By-Step)
++ [Process Infograph](https://github.com/dnif/AWS-Digi/wiki/Installation-of-DNIF)
 
 ***
 
-3.[DNIF Installation](https://github.com/dnif/AWS-Digi/wiki/DNIF-Installation-Step-By-Step)
-+ [Process Infograph](https://github.com/dnif/AWS-Digi/wiki/Installation-of-DNIF)
-
+3.[Working with DNIF](https://github.com/dnif/AWS-Digi/wiki/DNIF)
 ***
 
 4.[Interacting With DNIF](https://github.com/dnif/AWS-Digi/wiki/Interacting-with-DNIF)
