@@ -13,7 +13,11 @@ AWS-Digi is a ‘DNIF Open Source’ project which works on processing large vol
 
 ### **Platform**
 
-DNIF is a data platform that can collect, parse, enrich, index, balance, and analyze data in a continuously changing environment, helping enterprises take precautionary measures for cyber defense. It allows users to partition one data infrastructure and enable multiple teams to solve many challenges. Visit https://dnif.it to know more.
+DNIF is a data platform that can collect, parse, enrich, index, balance, and analyze data in a continuously changing environment, helping enterprises take precautionary measures for cyber defense. It allows users to partition one data infrastructure and enable multiple teams to solve many challenges.
+
+Understand DNIF platform and how it works: https://dnif.it/how-it-works.html
+
+Installing and getting started with DNIF: https://dnif.it/docs/guides/getting-started/
 
 ### **Tools Used**
 
@@ -27,3 +31,7 @@ Following are the tools used while running the project through DNIF :
 ### **Sources and Usage**
 
 Most of the resources listed below provide lists and/or APIs to obtain up-to-date (hopefully) information with regards to threats/attacks. All kinds of tools for parsing, creating and editing can be used for Threat Intelligence. But in this project, we used simple Python code to parse the data out of the data source. We used Python-based libraries like Beautiful Soup ver 4.0 in our code through which we were able to store the data in the required format i.e., the XLSX/JSON/CSV formats and further post the data to the platform used (DNIF).
+
+### **Installaing and Configuring DNIF**
+
+To know more about Installation and Configuration of DNIF visit [here](https://github.com/dnif/AWS-Digi/wiki/DNIF-Installation-Step-By-Step)
